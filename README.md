@@ -4,7 +4,7 @@ An AI-assisted blogging platform. Write, optimise and publish articles with buil
 
 >  API docs (Swagger): https://localhost:7086/swagger/index.html
 
-![Dashboard](docs/screenshots/dashboard.png)
+![Dashboard](docs/dashboard.png)
 
 ---
 
@@ -76,17 +76,15 @@ An AI-assisted blogging platform. Write, optimise and publish articles with buil
 |---|---|
 | ![Editor](docs/screenshots/editor-ai.png) | ![Trending](docs/trending.png) |
 
-| Blog detail and comments | Saved blogs |
-|---|---|
-| ![Detail](docs/blog-detail.png) | ![Saved](docs/saved.png) |
+ Saved blogs |
+|---|
+ ![Saved](docs/saved.png) |
 
-| Profile | Admin dashboard |
+| Profile | Writting Blog |
 |---|---|
-| ![Profile](docs/profile.png) | ![Admin](docs/admin-dashboard.png) |
+| ![Profile](docs/profile.png) | ![Admin](docs/writting-blog.png) |
 
-| Admin: pending blogs | Admin: users |
-|---|---|
-| ![Pending](docs/admin-pending.png) | ![Users](docs/admin-users.png) |
+
 
 ---
 
