@@ -66,27 +66,27 @@ An AI-assisted blogging platform. Write, optimise and publish articles with buil
 
 | Login | Register |
 |---|---|
-| ![Login](docs/screenshots/login.png) | ![Register](docs/screenshots/register.png) |
+| ![Login](docs/login.png) | ![Register](docs/register.png) |
 
 | Dashboard | Blog feed |
 |---|---|
-| ![Dashboard](docs/screenshots/dashboard.png) | ![Blog feed](docs/screenshots/blog-feed.png) |
+| ![Dashboard](docs/dashboard.png) | ![Blog feed](docs/blog-feed.png) |
 
 | Blog editor with AI tools | Trending news |
 |---|---|
-| ![Editor](docs/screenshots/editor-ai.png) | ![Trending](docs/screenshots/trending.png) |
+| ![Editor](docs/screenshots/editor-ai.png) | ![Trending](docs/trending.png) |
 
 | Blog detail and comments | Saved blogs |
 |---|---|
-| ![Detail](docs/screenshots/blog-detail.png) | ![Saved](docs/screenshots/saved.png) |
+| ![Detail](docs/blog-detail.png) | ![Saved](docs/saved.png) |
 
 | Profile | Admin dashboard |
 |---|---|
-| ![Profile](docs/screenshots/profile.png) | ![Admin](docs/screenshots/admin-dashboard.png) |
+| ![Profile](docs/profile.png) | ![Admin](docs/admin-dashboard.png) |
 
 | Admin: pending blogs | Admin: users |
 |---|---|
-| ![Pending](docs/screenshots/admin-pending.png) | ![Users](docs/screenshots/admin-users.png) |
+| ![Pending](docs/admin-pending.png) | ![Users](docs/admin-users.png) |
 
 ---
 
@@ -317,6 +317,6 @@ A free setup that works for demos:
 **Sakshi Pabrekar**
 
 - GitHub: [@sakshipabrekar](https://github.com/sakshipabrekar)
-- LinkedIn: _add your link_
+- LinkedIn: https://www.linkedin.com/in/sakshi-pabrekar-b53b1422b
 
 If this project helped you, consider giving it a star.
