@@ -1,0 +1,23 @@
+# React
+bloggenius-frontend/node_modules/
+bloggenius-frontend/dist/
+bloggenius-frontend/build/
+bloggenius-frontend/.env
+bloggenius-frontend/.env.local
+
+# ASP.NET Core
+Bloggeniusai/bin/
+Bloggeniusai/obj/
+Bloggeniusai/.vs/
+
+# Secrets
+**/appsettings.Development.json
+**/secrets.json
+
+# Logs
+*.log
+
+# Visual Studio
+.vscode/
+*.user
+*.suo

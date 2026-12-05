@@ -1,0 +1,19 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# ASP.NET Core user secrets
+secrets.json
+
+# Build folders
+bin/
+obj/
+
+# Frontend
+node_modules/
+dist/
+
+# IDE
+.vs/
+.vscode/

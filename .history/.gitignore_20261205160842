@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.dist/
+.env
+.history/
+.snapshots/
+.vs/
+bin/
+obj/
+logs/
+*.user
+appsettings.json
+appsettings.Development.json

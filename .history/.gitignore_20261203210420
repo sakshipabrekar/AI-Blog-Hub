@@ -1,0 +1,23 @@
+# React
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.env
+frontend/.env.local
+
+# ASP.NET Core
+backend/bin/
+backend/obj/
+backend/.vs/
+
+# Secrets
+**/appsettings.Development.json
+**/secrets.json
+
+# Logs
+*.log
+
+# Visual Studio
+.vscode/
+*.user
+*.suo
