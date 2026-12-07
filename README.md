@@ -5,7 +5,7 @@ An AI-assisted blogging platform. Write, optimise and publish articles with buil
 >  API docs (Swagger): https://localhost:7086/swagger/index.html
 
 ![Dashboard](docs/dashboard.png)
-
+ 
 ---
 
 ## Table of contents
